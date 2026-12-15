@@ -1,0 +1,9 @@
+.git
+.gitignore
+build/
+.vscode/
+.idea/
+*.o
+*.a
+*.so
+*.exe
